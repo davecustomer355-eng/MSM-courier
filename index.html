@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MSM Courier - Fast & Reliable Shipping Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">MSM Courier</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#tracking">Track</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Fast & Reliable Shipping Solutions</h1>
+                <p>MSM Courier - Your trusted logistics partner for domestic and international deliveries</p>
+                <button class="cta-button">Get Started</button>
+            </div>
+        </section>
+
+        <!-- Tracking Section -->
+        <section id="tracking" class="tracking-section">
+            <div class="container">
+                <h2>Track Your Parcel</h2>
+                <p>Enter your tracking ID to monitor your shipment in real-time</p>
+                <form class="tracking-form">
+                    <input type="text" id="tracking-id" name="tracking-id" placeholder="Enter your Tracking ID (e.g., MSM123456)" required>
+                    <button type="submit" class="submit-button">Track Shipment</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services">
+            <div class="container">
+                <h2>Our Services</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <h3>📦 Same-Day Delivery</h3>
+                        <p>Get your packages delivered within 24 hours in major cities</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>🌍 International Shipping</h3>
+                        <p>Reliable international courier services to 150+ countries</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>📍 Real-Time Tracking</h3>
+                        <p>Track your shipment every step of the way with live updates</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>🔒 Secure Handling</h3>
+                        <p>Professional and secure handling of your valuable items</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2>About MSM Courier</h2>
+                <p>With over a decade of experience in the logistics industry, MSM Courier is committed to providing fast, reliable, and affordable shipping solutions. We pride ourselves on our customer service excellence and on-time delivery guarantee.</p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Get in Touch</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Contact Information</h3>
+                        <p><strong>Email:</strong> <a href="mailto:support@msmcourier.online">support@msmcourier.online</a></p>
+                        <p><strong>Hours:</strong> Monday - Friday, 9:00 AM - 6:00 PM</p>
+                        <p><strong>Saturday:</strong> 10:00 AM - 4:00 PM</p>
+                    </div>
+                    <form class="contact-form">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="submit-button">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 MSM Courier. All rights reserved. | <a href="mailto:support@msmcourier.online">support@msmcourier.online</a></p>
+    </footer>
+
+    <script>
+        // Tracking form submission
+        document.querySelector('.tracking-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const trackingId = document.getElementById('tracking-id').value;
+            alert(`Tracking shipment: ${trackingId}\nTracking information would be displayed here.`);
+        });
+
+        // Contact form submission
+        document.querySelector('.contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you soon.');
+            this.reset();
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
